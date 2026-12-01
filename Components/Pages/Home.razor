@@ -7,7 +7,7 @@
 <SfTreeGrid @ref="TreeGrid" DataSource="@TreeData" IdMapping="TaskId" ParentIdMapping="ParentId" TreeColumnIndex="1">
     <SfToolbar>
         <ToolbarItems>
-            <ToolbarItem>
+            <ToolbarItem Type="ItemType.Input">
                 <Template>
                     <SfDropDownList DataSource="@PriorityData" TItem="DropDownData" TValue="string">
                         <DropDownListFieldSettings Value="Priority" Text="Priority"></DropDownListFieldSettings>
